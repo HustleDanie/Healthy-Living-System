@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "877918397306",
+    "project_id": "healthyliving-ai",
+    "storage_bucket": "healthyliving-ai.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:877918397306:android:1e3d9153e050424a822cc3",
+        "android_client_info": {
+          "package_name": "com.example.hello_world"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBwIil124X1ZRrLQQnESDdrobMXMmLwo-I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
